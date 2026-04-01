@@ -1,0 +1,100 @@
+body {
+    background-color: #121212;
+    color: #cfd8dc;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    margin: 0;
+    padding-bottom: 50px;
+}
+
+header {
+    background-color: #1a1e1c;
+    border-bottom: 2px solid #2e7d32;
+    padding: 15px 0;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+#judul {
+    color: #81c784;
+    text-align: center;
+    font-size: 22pt;
+    margin: 0;
+    letter-spacing: 1.5px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+table {
+    background-color: #1e2321;
+    width: 48%; 
+    min-width: 420px;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #2d3431;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+table:hover {
+    transform: translateY(-5px);
+    border-color: #4caf50;
+    background-color: #242b28;
+}
+
+thead th {
+    background-color: #2e7d32;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 11pt;
+    text-transform: uppercase;
+}
+
+.img-cell {
+    width: 150px;
+    padding: 15px;
+}
+
+.img-cell img {
+    border-radius: 6px;
+    width: 150px;
+    height: 150px;
+    object-fit: cover; 
+    display: block;
+}
+
+.info-cell {
+    padding: 10px 20px 10px 5px;
+    vertical-align: middle;
+}
+
+.info-cell p {
+    margin: 6px 0;
+    font-size: 10.5pt;
+    border-bottom: 1px solid #2d3431;
+    padding-bottom: 4px;
+}
+
+.info-cell p:last-child {
+    border-bottom: none;
+}
+
+.label {
+    color: #81c784;
+    font-weight: bold;
+    display: inline-block;
+    width: 70px;
+    font-size: 8.5pt;
+    text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+    table { width: 100%; }
+}
